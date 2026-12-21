@@ -1,0 +1,6 @@
+git version control this is new class 
+
+git init-- it initialize the local repo that track the changes 
+git status-- it will tell you the present status(untracked)
+git add . -- it will add the all file into the staging area
+git status-- tracked
